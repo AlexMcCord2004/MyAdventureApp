@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="MyAdventure" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" preservesSuperviewLayoutMargins="YES" image="Space" adjustsImageSizeForAccessibilityContentSizeCategory="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZwB-tq-7sZ">
+                                <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="ohV-xo-Tym">
+                                <rect key="frame" x="0.0" y="124" width="440" height="764"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleAspectFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="e0N-mM-aaC">
+                                        <rect key="frame" x="166.33333333333334" y="0.0" width="107.33333333333334" height="254.66666666666666"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Moon" translatesAutoresizingMaskIntoConstraints="NO" id="gZg-tI-g5b">
+                                                <rect key="frame" x="0.0" y="0.0" width="53.666666666666664" height="254.66666666666666"/>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="wordWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9ww-Dc-2QR">
+                                                <rect key="frame" x="53.666666666666657" y="0.0" width="53.666666666666657" height="254.66666666666666"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <color key="textColor" systemColor="groupTableViewBackgroundColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="gqU-fg-diM">
+                                        <rect key="frame" x="107.66666666666669" y="254.66666666666669" width="225" height="254.66666666666669"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Wzq-ZR-tqh">
+                                                <rect key="frame" x="0.0" y="110.33333333333331" width="75" height="34.333333333333343"/>
+                                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <color key="tintColor" systemColor="groupTableViewBackgroundColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                                    <color key="baseForegroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="choice1Tapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="HLE-Sp-jzr"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XsK-RZ-H2P">
+                                                <rect key="frame" x="74.999999999999986" y="110.33333333333331" width="75.000000000000014" height="34.333333333333343"/>
+                                                <color key="tintColor" systemColor="groupTableViewBackgroundColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                                    <color key="baseForegroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="choice2Tapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="GyD-B0-ved"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="esr-Wj-qD2">
+                                                <rect key="frame" x="150" y="110.33333333333331" width="75" height="34.333333333333343"/>
+                                                <color key="tintColor" systemColor="groupTableViewBackgroundColor"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                                    <color key="baseForegroundColor" systemColor="groupTableViewBackgroundColor"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="choice3Tapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ogM-gF-4Mx"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="m2i-Ic-H6X">
+                                        <rect key="frame" x="196" y="509.33333333333343" width="48" height="254.66666666666669"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        <color key="textColor" systemColor="groupTableViewBackgroundColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="0Y2-hY-BDu"/>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="1wg-bD-CNz"/>
+                            <constraint firstItem="ohV-xo-Tym" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="BY3-hv-iEh"/>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="Bs8-bn-pT3"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ohV-xo-Tym" secondAttribute="trailing" id="D7Z-dN-Uak"/>
+                            <constraint firstAttribute="bottom" secondItem="ZwB-tq-7sZ" secondAttribute="bottom" id="FXC-hV-FQi"/>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="GvI-DI-nXA"/>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="LW4-Ca-sfK"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="ohV-xo-Tym" secondAttribute="bottom" id="PrD-pv-Xwh"/>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailing" id="Rfm-fI-0Zi"/>
+                            <constraint firstItem="ohV-xo-Tym" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="SQ5-iP-8x0"/>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="WAS-aE-w5e"/>
+                            <constraint firstAttribute="bottom" secondItem="ZwB-tq-7sZ" secondAttribute="bottom" id="Z6P-Wz-G95"/>
+                            <constraint firstItem="ZwB-tq-7sZ" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailing" id="fAq-7Z-yM5"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="choiceButton1" destination="Wzq-ZR-tqh" id="vJo-zI-59b"/>
+                        <outlet property="choiceButton2" destination="XsK-RZ-H2P" id="LiI-Nj-iQj"/>
+                        <outlet property="choiceButton3" destination="esr-Wj-qD2" id="ipi-oH-8lI"/>
+                        <outlet property="statusLabel" destination="m2i-Ic-H6X" id="zaw-X1-Azl"/>
+                        <outlet property="storyLabel" destination="9ww-Dc-2QR" id="bSA-P4-JDn"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="49.618320610687022" y="105.63380281690141"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Moon" width="53.666667938232422" height="49.333332061767578"/>
+        <image name="Space" width="400" height="250"/>
+        <systemColor name="groupTableViewBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
